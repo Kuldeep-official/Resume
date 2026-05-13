@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuldeep Chowdhury | Digital Architect</title>
+    <!-- Meta Tags for SEO/Industry Acceptance -->
+    <meta name="description" content="Portfolio of Kuldeep Chowdhury - Digital Architect & BCA Student">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="overflow-hidden bg-[#020202] text-white">
+
+    <!-- PRELOADER -->
+    <div id="preloader" role="status" aria-label="Loading">
+        <div class="sig-container">
+            <svg class="signature-svg" viewBox="0 0 400 150">
+                <path class="sig-path" d="M80,80 C95,30 135,30 120,80 C105,130 160,110 190,70 M230,40 L230,120 M215,60 Q250,30 280,80 T330,90" stroke-linecap="round" />
+            </svg>
+            <div class="cursive-name">Kuldeep Chowdhury</div>
+        </div>
+    </div>
+
+    <!-- BACKGROUND ELEMENTS -->
+    <div id="cursor-blur" aria-hidden="true"></div>
+    <canvas id="starCanvas"></canvas>
+    <div class="fixed inset-0 z-[-2] opacity-20 pointer-events-none"></div>
+    <div class="orb w-96 h-96 bg-indigo-600/20 top-[-5%] left-[-5%]"></div>
+    <div class="orb w-[500px] h-[500px] bg-purple-600/10 bottom-[-5%] right-[-5%]"></div>
+
+    <!-- NAVIGATION -->
+    <nav id="main-nav" class="flex items-center justify-between px-10 py-6 border-b border-white/5 glass sticky top-0 z-[100]">
+        <div class="text-3xl font-black tracking-tighter hover:scale-110 transition cursor-pointer">
+            <span class="rgb-text-flow">KC</span>
+        </div>
+        <div class="hidden md:flex gap-10 text-xs font-black tracking-[0.4em] uppercase">
+            <a href="#hero" class="rgb-text-flow hover:opacity-100 transition">Base</a>
+            <a href="#arsenal" class="rgb-text-flow hover:opacity-100 transition">Arsenal</a>
+            <a href="#projects" class="rgb-text-flow hover:opacity-100 transition">Works</a>
+            <a href="#contact" class="rgb-text-flow hover:opacity-100 transition">Connect</a>
+        </div>
+        <button onclick="toggleHire(true)" class="px-6 py-2 border border-white/20 rounded-full text-[11px] font-black tracking-widest hover:bg-white hover:text-black transition cursor-pointer rgb-text-flow">HIRE</button>
+    </nav>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="relative min-h-[90vh] flex items-center pt-10 pb-10 z-10">
+            <div class="container mx-auto px-8 flex flex-col lg:flex-row items-center justify-between gap-12">
+                <div class="lg:w-1/2 space-y-6 relative">
+                    <div class="absolute -top-20 -left-10 text-[12rem] font-black text-white/[0.02] select-none pointer-events-none uppercase">CODE</div>
+                    <p class="text-indigo-400 font-bold tracking-[0.5em] uppercase text-sm">Open for impact. Ready for code</p>
+                    <h1 class="text-5xl lg:text-[7.5rem] font-extrabold leading-[0.8] tracking-tighter uppercase whitespace-nowrap">
+                        <span class="rgb-text-flow">Kuldeep</span> <br>
+                        <span class="text-outline hover:text-white transition duration-700 italic">Chowdhury</span>
+                    </h1>
+                    <p class="text-xl text-gray-400 max-w-md leading-relaxed border-l-2 border-indigo-500 pl-6">
+                        BCA Student & Digital Enthusiast. I focus between <span class="text-white font-bold italic underline">high-end design</span> and scalable backend logic.
+                    </p>
+                    <div class="flex flex-wrap gap-8 pt-6">
+                        <button onclick="toggleResume(true)" class="relative bg-white text-black font-black text-lg px-10 py-4 rounded-2xl hover:-translate-y-1 transition duration-300">
+                            FETCH RESUME
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2 perspective-1000 w-full flex justify-center lg:justify-end">
+                    <div id="card" class="rgb-card p-1 shadow-[0_0_60px_-15px_rgba(99,102,241,0.5)] transform-gpu transition-transform duration-100 w-full max-w-[420px]">
+                        <div class="bg-[#050505] rounded-[1.9rem] overflow-hidden">
+                            <div class="h-[450px] relative overflow-hidden">
+                                <img src="A1.jpg" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-1000" alt="Kuldeep Chowdhury Profile">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARSENAL MARQUEE -->
+        <div id="arsenal" class="py-14 bg-indigo-600 rotate-[-2deg] scale-105 border-y-4 border-black z-50 relative mt-20 mb-20">
+            <div class="flex overflow-hidden whitespace-nowrap">
+                <div class="flex space-x-12 animate-marquee text-4xl font-black text-black italic">
+                    <span>HTML</span> <span>/</span> <span>CSS</span> <span>/</span> <span>TAILWIND</span> <span>/</span> <span>PYTHON</span> <span>/</span> <span>JAVASCRIPT</span> <span>/</span> <span>REACT</span> <span>/</span> <span>THREE JS</span> <span>/</span> <span>CHART JS</span> <span>/</span> <span>SQL</span> <span>/</span> <span>POSTGRESQL</span> <span>/</span> <span>AND MORE</span> <span>/</span>
+                    <span>HTML</span> <span>/</span> <span>CSS</span> <span>/</span> <span>TAILWIND</span> <span>/</span> <span>PYTHON</span> <span>/</span> <span>JAVASCRIPT</span> <span>/</span> <span>REACT</span> <span>/</span> <span>THREE JS</span> <span>/</span> <span>CHART JS</span> <span>/</span> <span>SQL</span> <span>/</span> <span>POSTGRESQL</span> <span>/</span> <span>AND MORE</span> <span>/</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- MODALS -->
+    <section id="resume-modal" class="fixed inset-0 z-[1000] flex items-center justify-center opacity-0 pointer-events-none transition-all duration-500 p-4" role="dialog" aria-modal="true">
+        <div onclick="toggleResume(false)" class="absolute inset-0 bg-black/80 backdrop-blur-xl"></div>
+        <div id="modal-card" class="relative w-full max-w-2xl glass rounded-[2.5rem] p-1 transform scale-90 transition-transform duration-500">
+            <div class="bg-[#080808]/90 rounded-[2.4rem] p-6 md:p-10 relative overflow-hidden">
+                <button onclick="toggleResume(false)" class="absolute top-6 right-6 text-white/40 hover:text-white transition-all hover:rotate-90 z-20" aria-label="Close modal">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+                <div class="text-center">
+                    <h2 class="text-4xl md:text-6xl font-black uppercase tracking-tighter rgb-text-flow mb-2">Resume.exe</h2>
+                    <p class="text-indigo-400 font-bold tracking-[0.4em] uppercase text-[10px] mb-6">System Status: Download Ready</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                        <div class="aspect-video md:aspect-square bg-white/5 rounded-3xl border border-white/10 flex items-center justify-center relative group overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-br from-indigo-500/20 to-transparent"></div>
+                            <div class="text-center p-4">
+                                <div class="w-12 h-12 bg-indigo-500/20 rounded-full flex items-center justify-center mx-auto mb-3 border border-indigo-500/40">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                                </div>
+                                <p class="text-[10px] font-bold text-white/60 tracking-widest uppercase">Preview_Encrypted.pdf</p>
+                            </div>
+                        </div>
+                        <div class="text-left space-y-4">
+                            <div class="glass p-5 rounded-2xl border-white/5">
+                                <h3 class="text-white font-bold text-lg">Kuldeep_Chowdhury_CV</h3>
+                                <p class="text-gray-500 text-[9px] tracking-widest uppercase">FULL-STACK-Developer / BCA STUDENT</p>
+                                <div class="h-px bg-white/10 my-3"></div>
+                                <p class="text-gray-400 text-xs leading-relaxed">Contains full technical detailed arsenal, professional timeline, and specialized project details.</p>
+                            </div>
+                            <a href="#" class="block w-full bg-white text-black font-black py-4 rounded-xl text-center transition-all hover:scale-[1.02] active:scale-95 text-sm shadow-[0_15px_30px_-10px_rgba(255,255,255,0.2)]">
+                                DOWNLOAD FILE COPY...
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="hire-modal" class="fixed inset-0 z-[1000] flex items-center justify-center opacity-0 pointer-events-none transition-all duration-500 p-4" role="dialog" aria-modal="true">
+        <div onclick="toggleHire(false)" class="absolute inset-0 bg-black/80 backdrop-blur-xl"></div>
+        <div id="hire-card" class="relative w-full max-w-lg glass rounded-[2.5rem] p-1 transform scale-90 transition-transform duration-500">
+            <div class="bg-[#080808]/90 rounded-[2.4rem] p-10 relative overflow-hidden text-center">
+                <button onclick="toggleHire(false)" class="absolute top-6 right-6 text-white/40 hover:text-white transition-all hover:rotate-90 z-20" aria-label="Close modal">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+                <h2 class="text-4xl font-black uppercase tracking-tighter mb-4">Let's Build Together</h2>
+                <div class="h-px w-20 bg-indigo-500 mx-auto mb-8"></div>
+                <p class="text-gray-400 text-sm mb-10 leading-relaxed uppercase tracking-widest">For Hirings, Internships, Projects, Email to Connect:</p>
+                <a href="mailto:kuldeepchowdhury01@gmail.com" class="text-xl md:text-2xl font-black rgb-text-flow break-all select-all">
+                    kuldeepchowdhury01@gmail.com
+                </a>
+                <div class="mt-12 flex flex-col gap-4">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kuldeepchowdhury01@gmail.com" target="_blank" class="rgb-bg-flow text-black font-black py-4 rounded-xl hover:scale-105 transition-transform uppercase text-lg text-center">CONNECT</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="py-40 text-center relative overflow-hidden z-10">
+        <h2 class="text-indigo-500 font-bold tracking-[1em] uppercase text-xs mb-8">Initiate Communication</h2>
+        <a href="mailto:kuldeepchowdhury01@gmail.com" class="text-6xl lg:text-[10rem] font-black uppercase hover:text-outline transition-all duration-700 rgb-text-flow">
+            Let's Talk
+        </a>
+        <div class="mt-20 opacity-30 text-[10px] tracking-[0.5em] uppercase rgb-text-flow">© Kuldeep Chowdhury | BCA | 2026</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
